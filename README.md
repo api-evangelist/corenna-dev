@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Corenna is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://corenna.dev/
+Corenna is a mobile‑first app delivery platform that lets developers build native Android and iOS applications directly from source code repositories such as GitHub, without requiring a Mac, Xcode, or Android Studio. Users can connect their GitHub repos written in Flutter, React Native, Expo, Lovable, Bolt, v0, Replit or Cursor, and the service handles code analysis, signing, and publishing to Google Play or the Apple App Store. The platform also offers free build checks, paid plans for downloading signed binaries, and integrates with AI assistants for automated build workflows. Documentation, pricing, and support resources are publicly available on the site.
+
+**Areas:** Company · Mobile · Build · Android · iOS · CI/CD
+
+## Corenna on APIs.io
+
+Everything profiled for Corenna is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/corenna-dev/](https://apis.io/providers/corenna-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Corenna API](https://apis.io/apis/corenna-dev/corenna-api/) — Corenna provides a mobile‑first app delivery platform with documentation at https://corenna.dev/docs. No machine‑readable contract was found; the API root…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Corenna Domain Security](https://apis.io/security/corenna-dev/corenna-dev-domain-security/)
+- [Corenna Vulnerability Disclosure](https://apis.io/security/corenna-dev/corenna-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Corenna Plans Pricing](https://apis.io/plans/corenna-dev/corenna-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://corenna.dev/)
+- [Documentation](https://corenna.dev/docs)
+- [Getting started](https://corenna.dev/blog/app-signing-setup)
+- [Pricing](https://corenna.dev/pricing)
+- [Blog](https://corenna.dev/blog)
+- [Security](https://corenna.dev/security)
+- [Terms of service](https://corenna.dev/terms)
+- [Privacy policy](https://corenna.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 22.4** — emerging · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.3 |
+| Access clarity | 40.9 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 20.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/corenna-dev/](https://apis.io/providers/corenna-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Corenna: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/corenna-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
